@@ -1,0 +1,22 @@
+# Minimal requirements - install these first
+streamlit>=1.30.0
+pandas>=2.0.0
+numpy<2.0.0
+scikit-learn>=1.3.0
+plotly>=5.18.0
+
+# YData Profiling for EDA
+ydata-profiling>=4.6.0
+streamlit-pandas-profiling>=0.1.3
+
+# Barfi for visual workflow
+barfi>=0.7.0
+
+# PyCaret - if this fails, see INSTALL.md for alternatives
+# Install dependencies first
+Cython>=0.29.0
+setuptools>=65.0.0
+wheel>=0.38.0
+
+# Then install PyCaret
+pycaret
